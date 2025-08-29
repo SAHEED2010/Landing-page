@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Store Landing Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+  <!-- Header -->
+  <header class="bg-white shadow-md">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-blue-600">MyStore</h1>
+      <nav class="space-x-4 hidden md:flex">
+        <a href="#" class="text-gray-700 hover:text-blue-600">Home</a>
+        <a href="#" class="text-gray-700 hover:text-blue-600">Shop</a>
+        <a href="#" class="text-gray-700 hover:text-blue-600">About</a>
+        <a href="#" class="text-gray-700 hover:text-blue-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Product Section -->
+  <section class="container mx-auto py-10 px-4">
+    <h2 class="text-3xl font-bold text-center mb-8">Our Products</h2>
+    <div class="grid gap-6 sm:grid-cols-2 md:grid-cols-4">
+      <!-- Product Card -->
+      <div class="bg-white shadow-md rounded-lg p-4 product-card">
+        <img src="./images/download (1).jpeg" alt="Product 1" class="w-full rounded-md mb-4">
+        <h3 class="text-lg font-semibold mb-2">Different series of Iphone</h3>
+        <p class="text-gray-600 mb-4">we have different series of Iphone like Iphone 11, Iphone 12, Iphone 13, Iphone 14, Iphone 15</p> 
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">Shop Now</button>
+      </div>
+      <div class="bg-white shadow-md rounded-lg p-4 product-card">
+        <img src="./images/download.jpeg" alt="Product 2" class="w-full rounded-md mb-4">
+        <h3 class="text-lg font-semibold mb-2">Phone Watch</h3>
+        <p class="text-gray-600 mb-4">we have different series of Phone Watch.</p>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">Shop Now</button>
+      </div>
+      <div class="bg-white shadow-md rounded-lg p-4 product-card">
+        <img src="./images/images.png" alt="Product 3" class="w-full rounded-md mb-4">
+        <h3 class="text-lg font-semibold mb-2">Glasses</h3>
+        <p class="text-gray-600 mb-4">we have different series of Glasses, either for fashion, protection or sun glasses.</p>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">Get yours Now</button>
+      </div>
+      <div class="bg-white shadow-md rounded-lg p-4 product-card">
+        <img src="./images/86.png" alt="Product 4" class="w-full rounded-md mb-4">
+        <h3 class="text-lg font-semibold mb-2">Samsung Series</h3>
+        <p class="text-gray-600 mb-4">we have different series of Samsung phones including Galaxy S21, S22, and S23.</p>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">Shop Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white shadow-inner py-4 mt-10">
+    <div class="container mx-auto text-center text-gray-600">
+      &copy; 2025 MyStore. All Rights Reserved.
+    </div>
+  </footer>
+</body>
+</html>
